@@ -1,0 +1,192 @@
+{
+  "crops": [
+    {
+      "id": "palay",
+      "name": "Palay / Bigas",
+      "scientificName": "Oryza sativa",
+      "category": "Cereal / Staple",
+      "icon": "🌾",
+      "idealSoil": "Clay loam to silty clay, pH 5.5 - 6.5",
+      "growingDays": "110 - 130 araw (depende sa barayti: RC222, RC160, NSIC Rc 216)",
+      "plantingSeason": "Wet Season (Mayo - Nobyembre) / Dry Season (Disyembre - Abril)",
+      "waterRequirement": "Mataas (5-7cm nakababad na tubig habang vegetative stage)",
+      "fertilizerSchedule": [
+        {"stage": "Basal (Bago itanim / 0-14 DAP)", "fertilizer": "14-14-14 (Complete) o Organikong compost / Dumi ng manok (4-6 sako/ha)"},
+        {"stage": "Early Tillering (21-25 DAP)", "fertilizer": "46-0-0 (Urea) o 16-20-0 (Ammophos)"},
+        {"stage": "Panicle Initiation (45-50 DAP)", "fertilizer": "0-0-60 (Muriate of Potash) + 46-0-0 para sa buong butil"}
+      ],
+      "commonPests": ["Rice Stem Borer (Uod sa uhay)", "Brown Planthopper (BPH / Talon-talon)", "Rice Bug (Atangya)", "Rats (Daga)"],
+      "commonDiseases": ["Rice Blast (Tuyo / Sunog)", "Bacterial Leaf Blight (BLB)", "Tungro Virus", "Sheath Blight"],
+      "naturalRemedies": [
+        "FPJ (Fermented Plant Juice) gawa sa talbos ng kangkong o saging para sa pampataba",
+        "Neem leaf extract + hugas-bigas laban sa BPH at leafhoppers",
+        "Sili + Bawang concoction pang-spray laban sa atangya sa gabi"
+      ],
+      "yieldPerHa": "4,000 - 7,000 kg / ektarya",
+      "currentDAFarmgatePrice": 22.50,
+      "currentRetailPrice": 48.00,
+      "unit": "kg"
+    },
+    {
+      "id": "mais",
+      "name": "Mais (Yellow / White Corn)",
+      "scientificName": "Zea mays",
+      "category": "Cereal / Grain",
+      "icon": "🌽",
+      "idealSoil": "Well-drained sandy loam hanggang clay loam, pH 5.8 - 7.0",
+      "growingDays": "95 - 115 araw (Green corn: 70-75 araw)",
+      "plantingSeason": "Oktubre - Disyembre (Dry) at Mayo - Hulyo (Wet)",
+      "waterRequirement": "Katamtaman; iwasan ang pagbabaha lalo na sa unang buwan",
+      "fertilizerSchedule": [
+        {"stage": "Basal (Pagpupunla)", "fertilizer": "14-14-14 (6-8 sako/ha) + Organikong pataba"},
+        {"stage": "Side-dressing 1 (25-30 DAP)", "fertilizer": "46-0-0 Urea (2-3 sako/ha)"},
+        {"stage": "Tasseling (45-50 DAP)", "fertilizer": "Urea + 0-0-60 Potash para sa malalaking mais"}
+      ],
+      "commonPests": ["Fall Armyworm (FAW / Harabas)", "Corn Borer", "Corn Earworm", "Aphids"],
+      "commonDiseases": ["Corn Rust (Kalawang)", "Downy Mildew", "Bacterial Stalk Rot", "Leaf Blight"],
+      "naturalRemedies": [
+        "Paglagay ng buhangin na may abo sa talbos ng mais laban sa uod ng Harabas",
+        "Bacillus thuringiensis (Bt) spray o Metarhizium anisopliae biopesticide",
+        "FAA (Fish Amino Acid) para sa nitrogen booster bago mag-tassel"
+      ],
+      "yieldPerHa": "5,000 - 8,500 kg / ektarya (Hybrid)",
+      "currentDAFarmgatePrice": 18.00,
+      "currentRetailPrice": 38.00,
+      "unit": "kg"
+    },
+    {
+      "id": "talong",
+      "name": "Talong (Eggplant)",
+      "scientificName": "Solanum melongena",
+      "category": "Vegetable / Solanaceous",
+      "icon": "🍆",
+      "idealSoil": "Deep, fertile, sandy loam na mayaman sa organic matter, pH 6.0 - 6.8",
+      "growingDays": "70 - 90 araw mula paglipat (harvestable hanggang 4-6 na buwan)",
+      "plantingSeason": "Buong taon; pinakamaganda sa Oktubre hanggang Pebrero",
+      "waterRequirement": "Regular na pagdidilig tuwing 2-3 araw lalo na sa pamumulaklak",
+      "fertilizerSchedule": [
+        {"stage": "Transplanting Basal", "fertilizer": "14-14-14 (10g bawat puno) + Vermicast / Compost"},
+        {"stage": "Vegetative (14 & 30 DAT)", "fertilizer": "16-20-0 o 46-0-0 tinunaw sa tubig (Drench)"},
+        {"stage": "Fruiting (Kada 2 linggo habang nag-aani)", "fertilizer": "14-14-14 + 0-0-60 Potash para tuluy-tuloy ang bunga"}
+      ],
+      "commonPests": ["Eggplant Fruit and Shoot Borer (EFSB)", "Whiteflies", "Thrips", "Leafhoppers"],
+      "commonDiseases": ["Bacterial Wilt (Biglaang pagkalanta)", "Phomopsis Blight", "Anthracnose"],
+      "naturalRemedies": [
+        "Agad na putulin at sunugin ang mga nalalantang sanga na may uod ng EFSB",
+        "Dilaw na sticky traps laban sa whiteflies at thrips",
+        "Pagtatanim ng marigold at basil sa paligid bilang insect repellent"
+      ],
+      "yieldPerHa": "15,000 - 25,000 kg / ektarya",
+      "currentDAFarmgatePrice": 35.00,
+      "currentRetailPrice": 75.00,
+      "unit": "kg"
+    },
+    {
+      "id": "kamatis",
+      "name": "Kamatis (Tomato)",
+      "scientificName": "Solanum lycopersicum",
+      "category": "Vegetable / Solanaceous",
+      "icon": "🍅",
+      "idealSoil": "Well-drained loam soil, pH 6.0 - 7.0",
+      "growingDays": "65 - 80 araw mula paglipat",
+      "plantingSeason": "Oktubre - Pebrero (Off-season: Mayo-Hulyo may rain shelter)",
+      "waterRequirement": "Pantay na dilig sa lupa; iwasang mabasa ang dahon upang maiwasan ang fungi",
+      "fertilizerSchedule": [
+        {"stage": "Basal", "fertilizer": "14-14-14 + Dumi ng baka o manok na pabulok na"},
+        {"stage": "Vegetative (21 DAT)", "fertilizer": "16-20-0 o CalPhos (Calcium Phosphate) concoction"},
+        {"stage": "Pamumunga (45 DAT)", "fertilizer": "0-0-60 Potash + Eggshell vinegar spray (Calcium pampatibay ng balat ng kamatis laban sa blossom end rot)"}
+      ],
+      "commonPests": ["Tomato Fruitworm", "Whiteflies", "Leafminer", "Mites"],
+      "commonDiseases": ["Early / Late Blight", "Bacterial Wilt", "Tomato Leaf Curl Virus (TYLCV)"],
+      "naturalRemedies": [
+        "Eggshell na binabad sa suka (Water Soluble Calcium) laban sa itim na pwet ng kamatis (Blossom End Rot)",
+        "Baking soda solution (1 kutsara sa 1 litrong tubig) laban sa fungal blight",
+        "Neem oil spray tuwing hapon bago dumilim"
+      ],
+      "yieldPerHa": "12,000 - 20,000 kg / ektarya",
+      "currentDAFarmgatePrice": 40.00,
+      "currentRetailPrice": 90.00,
+      "unit": "kg"
+    },
+    {
+      "id": "sibuyas",
+      "name": "Sibuyas (Red & Yellow Onion)",
+      "scientificName": "Allium cepa",
+      "category": "High Value Commercial Crop",
+      "icon": "🧅",
+      "idealSoil": "Friable, well-drained sandy loam to silty loam, pH 6.0 - 6.8",
+      "growingDays": "90 - 120 araw mula paglipat",
+      "plantingSeason": "Nobyembre hanggang Enero (Dry season crop sa Nueva Ecija, Pangasinan, Mindoro)",
+      "waterRequirement": "Regular ngunit mababaw; itigil ang pagdidilig 2 linggo bago anihin",
+      "fertilizerSchedule": [
+        {"stage": "Basal", "fertilizer": "14-14-14 (8-10 sako/ha) + Masaganang organikong compost"},
+        {"stage": "15 & 30 DAT", "fertilizer": "16-20-0 + 46-0-0 Urea (Side dress)"},
+        {"stage": "Bulbing stage (45-60 DAT)", "fertilizer": "0-0-60 Muriate of Potash (Pampalaki at pampatigas ng bombilya)"}
+      ],
+      "commonPests": ["Onion Thrips (Pangungulot ng dulo ng dahon)", "Armyworm / Harabas", "Cutworm"],
+      "commonDiseases": ["Purple Blotch (Alternaria porri)", "Twister Disease (Anthracnose)", "Basal Plate Rot"],
+      "naturalRemedies": [
+        "Asul na sticky traps para sa thrips (mas epektibo kaysa sa dilaw)",
+        "Wood ash (Abo ng kahoy) na ibinudbod sa paligid ng puno laban sa fungi at uod",
+        "Trichoderma biocon inoculation sa lupa bago magtanim"
+      ],
+      "yieldPerHa": "10,000 - 18,000 kg / ektarya",
+      "currentDAFarmgatePrice": 65.00,
+      "currentRetailPrice": 140.00,
+      "unit": "kg"
+    },
+    {
+      "id": "sili",
+      "name": "Sili (Labuyo / Panigang)",
+      "scientificName": "Capsicum frutescens / annuum",
+      "category": "High Value Spice",
+      "icon": "🌶️",
+      "idealSoil": "Well-drained loam, rich in humus, pH 5.5 - 6.8",
+      "growingDays": "75 - 90 araw mula paglipat; nagbubunga ng hanggang 1 taon",
+      "plantingSeason": "Buong taon",
+      "waterRequirement": "Katamtaman; ayaw ng basang-basa na ugat",
+      "fertilizerSchedule": [
+        {"stage": "Basal", "fertilizer": "14-14-14 + Compost / Carbonized Rice Hull (CRH)"},
+        {"stage": "Buwanang abonohan", "fertilizer": "Kombinasyon ng 16-20-0 at 0-0-60 + FPJ"}
+      ],
+      "commonPests": ["Broad Mites", "Thrips", "Aphids", "Fruit Fly"],
+      "commonDiseases": ["Anthracnose (Pangungulubot ng bunga)", "Bacterial Wilt", "Chili Veinal Mottle Virus"],
+      "naturalRemedies": [
+        "Gata at sabon solution para sa mites",
+        "Sili-bawang-luya fermented spray laban sa mga sumisipsip na insekto",
+        "Tamang distansya ng tanim (60cm) para sa sirkulasyon ng hangin"
+      ],
+      "yieldPerHa": "4,000 - 8,000 kg / ektarya",
+      "currentDAFarmgatePrice": 120.00,
+      "currentRetailPrice": 250.00,
+      "unit": "kg"
+    },
+    {
+      "id": "ampalaya",
+      "name": "Ampalaya (Bitter Gourd)",
+      "scientificName": "Momordica charantia",
+      "category": "Cucurbit / Vegetable",
+      "icon": "🥒",
+      "idealSoil": "Sandy loam na mayaman sa organikong bagay, pH 6.0 - 6.7",
+      "growingDays": "50 - 60 araw mula paglipat hanggang unang ani",
+      "plantingSeason": "Buong taon; kailangan ng balag (trellis)",
+      "waterRequirement": "Madalas lalo na sa pamumulaklak at pamumunga",
+      "fertilizerSchedule": [
+        {"stage": "Basal", "fertilizer": "14-14-14 + 2 pala ng compost bawat hukay"},
+        {"stage": "Pagtakip sa trellis", "fertilizer": "46-0-0 Urea + 16-20-0"},
+        {"stage": "Pamumunga", "fertilizer": "0-0-60 Potash linggu-linggo"}
+      ],
+      "commonPests": ["Fruit Fly (Bactrocera cucurbitae)", "Aphids", "Thrips"],
+      "commonDiseases": ["Downy Mildew", "Powdery Mildew", "Bacterial Wilt"],
+      "naturalRemedies": [
+        "Pagbalot ng bunga ng dyaryo o plastic bag (Fruit bagging) para hindi madapuan ng fruit fly",
+        "Pheromone trap (Cue-lure) para huliin ang mga lalatang manganganak",
+        "Gatas na spray (1 bahagi gatas, 9 bahagi tubig) laban sa powdery mildew"
+      ],
+      "yieldPerHa": "15,000 - 22,000 kg / ektarya",
+      "currentDAFarmgatePrice": 45.00,
+      "currentRetailPrice": 95.00,
+      "unit": "kg"
+    }
+  ]
+}

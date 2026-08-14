@@ -1,0 +1,252 @@
+{
+  "monthlyCalendar": [
+    {
+      "month": 1,
+      "monthName": "Enero (January)",
+      "season": "Amihan (Cool Dry Season)",
+      "highRiskPests": [
+        {
+          "pestName": "Onion Thrips",
+          "crop": "Sibuyas, Bawang",
+          "riskLevel": "Mataas",
+          "symptoms": "Pilak na guhit sa dahon, kulot at tuyong dulo",
+          "prevention": "Maglagay ng asul na sticky traps; panatilihing basa ang lupa ngunit may magandang daluyan",
+          "remedy": "Neem oil spray sa ilalim ng dahon sa madaling araw; Spinosad kung malubha"
+        },
+        {
+          "pestName": "Downy Mildew",
+          "crop": "Kamatis, Ampalaya, Pipino",
+          "riskLevel": "Katamtaman",
+          "symptoms": "Dilaw na batik sa ibabaw ng dahon, puting amag sa ilalim",
+          "prevention": "Palawakin ang pagitan ng mga tanim para sa hangin",
+          "remedy": "Copper hydroxide o Baking soda + coconut oil spray"
+        }
+      ],
+      "farmingTip": "Mainam ang panahong ito para sa pag-ani ng palay sa Luzon at paglilipat-tanim ng sibuyas at gulay."
+    },
+    {
+      "month": 2,
+      "monthName": "Pebrero (February)",
+      "season": "Amihan (Dry & Sunny)",
+      "highRiskPests": [
+        {
+          "pestName": "Fall Armyworm (FAW / Harabas)",
+          "crop": "Mais, Tubo, Sorghum",
+          "riskLevel": "Mataas",
+          "symptoms": "Kinain ang ubod ng dahon, parang dinurog na lagari (frass/dumi)",
+          "prevention": "I-intercrop ang mais sa legumbre gaya ng munggo o mani",
+          "remedy": "Maglagay ng tuyong buhangin na may abo sa ubod; Bt (Bacillus thuringiensis) spray"
+        },
+        {
+          "pestName": "Eggplant Fruit & Shoot Borer (EFSB)",
+          "crop": "Talong",
+          "riskLevel": "Mataas",
+          "symptoms": "Lantang talbos sa tanghali, butas sa bunga na may dumi",
+          "prevention": "Pruning ng apektadong talbos tuwing umaga bago lumabas ang uod",
+          "remedy": "Neem seed kernel extract o Pheromone lure traps"
+        }
+      ],
+      "farmingTip": "Paghahanda para sa tag-init; maglagay ng mulch (dayami o tuyong damo) sa paligid ng tanim upang mapanatili ang moisture."
+    },
+    {
+      "month": 3,
+      "monthName": "Marso (March)",
+      "season": "Tag-init (Dry Season / Heat Stress)",
+      "highRiskPests": [
+        {
+          "pestName": "Red Spider Mites & Broad Mites",
+          "crop": "Sili, Kamatis, Papaya",
+          "riskLevel": "Napakataas",
+          "symptoms": "Bumabaluktot ang dahon paibaba (parang bangka), naninilaw",
+          "prevention": "Madalas na misting o pag-spray ng tubig sa dahon",
+          "remedy": "Sabon panlaba (potassium soap) solution o Sulfur dust"
+        },
+        {
+          "pestName": "Mango Leafhopper (Talon-talon)",
+          "crop": "Mangga",
+          "riskLevel": "Napakataas (Pamumulaklak ng Mangga)",
+          "symptoms": "Nalaglag na bulaklak, maitim na amag (sooty mold) dahil sa honeydew",
+          "prevention": "Magbawas ng mga sanga upang pumasok ang sikat ng araw",
+          "remedy": "Beauveria bassiana entomopathogenic fungus o DA-approved insect growth regulator"
+        }
+      ],
+      "farmingTip": "Bawasan ang pagsasayang ng tubig; patubigan sa gabi o madaling-araw upang maiwasan ang evaporation."
+    },
+    {
+      "month": 4,
+      "monthName": "Abril (April)",
+      "season": "Puncak ng Tag-init (Peak Summer)",
+      "highRiskPests": [
+        {
+          "pestName": "Brown Planthopper (BPH)",
+          "crop": "Palay (Dry Season crop)",
+          "riskLevel": "Mataas",
+          "symptoms": "Hopperburn (patse-patseng pagkatuyo ng palay na parang nasunog)",
+          "prevention": "Huwag sobrang damihan ang Urea; patuyuin muna ang palayan (AWD method)",
+          "remedy": "Alisin ang tubig sa sakahan ng 3 araw; protektahan ang gagamba at tutubi bilang natural predators"
+        }
+      ],
+      "farmingTip": "Mag-imbak ng binhi sa malamig na lugar. Pag-aralan ang alternatibong patubig bago pumasok ang tag-ulan."
+    },
+    {
+      "month": 5,
+      "monthName": "Mayo (May)",
+      "season": "Transition to Habagat (Pagsisimula ng Tag-ulan)",
+      "highRiskPests": [
+        {
+          "pestName": "Rice Blast (Magnaporthe oryzae)",
+          "crop": "Palay",
+          "riskLevel": "Katamtaman pataas",
+          "symptoms": "Mala-brilyanteng sugat sa dahon na may abuhing gitna",
+          "prevention": "Paggamit ng sertipikadong binhi (certified inbred/hybrid); iwasan ang labis na nitrogen",
+          "remedy": "I-spray ng Trichoderma harzianum o copper fungicide"
+        },
+        {
+          "pestName": "Damping-Off & Seedling Rot",
+          "crop": "Lahat ng punla (Kamatis, Talong, Sili, Sibuyas)",
+          "riskLevel": "Mataas",
+          "symptoms": "Nabubulok ang tangkay ng punla sa bandang lupa at natutumba",
+          "prevention": "Paggamit ng punlaan na may magandang drainage at carbonized rice hull",
+          "remedy": "Bawasan ang dilig, ibilad sa umaga, lagyan ng wood ash"
+        }
+      ],
+      "farmingTip": "Simula ng pag-aararo at paglilinang para sa Wet Season palay. Suriin ang mga kanal ng patubig at drainage."
+    },
+    {
+      "month": 6,
+      "monthName": "Hunyo (June)",
+      "season": "Habagat (Wet Season / Monsoon)",
+      "highRiskPests": [
+        {
+          "pestName": "Bacterial Leaf Blight (BLB)",
+          "crop": "Palay",
+          "riskLevel": "Mataas",
+          "symptoms": "Dilaw hanggang puting guhit mula sa dulo ng dahon papasok",
+          "prevention": "Iwasan ang paglubog ng palay sa maruming baha; balanseng N-P-K fertilizer",
+          "remedy": "Ibaba ang antas ng tubig sa palayan; huwag maglagay ng nitrogen habang may sakit"
+        },
+        {
+          "pestName": "Golden Apple Snail (Kuhol)",
+          "crop": "Bagong lipat-tanim na Palay",
+          "riskLevel": "Napakataas",
+          "symptoms": "Pinutol ang mga sariwang punla pagkatapos itanim",
+          "prevention": "Maglagay ng screen sa papasok na patubig; maglagay ng sanga ng papaya o gabi sa gilid pangkolekta",
+          "remedy": "Manwal na pulot ng itlog at kuhol; magpakawala ng itik 30 araw bago magtanim"
+        }
+      ],
+      "farmingTip": "Ihanda ang drainage canals upang maiwasan ang waterlogging kapag may biglaang malakas na ulan."
+    },
+    {
+      "month": 7,
+      "monthName": "Hulyo (July)",
+      "season": "Habagat / Bagyo Season (Monsoon Floods)",
+      "highRiskPests": [
+        {
+          "pestName": "Rice Stem Borer (Deadheart / Whitehead)",
+          "crop": "Palay",
+          "riskLevel": "Mataas",
+          "symptoms": "Patay na ubod (Deadheart) o puti at walang lamang uhay (Whitehead)",
+          "prevention": "Sabayang pagtatanim (synchronous planting); pag-alis ng dayami",
+          "remedy": "Trichogramma chilonis egg parasitoids release sa bukid; pheromone traps"
+        },
+        {
+          "pestName": "Anthracnose Fruit Rot",
+          "crop": "Sili, Mangga, Ampalaya",
+          "riskLevel": "Mataas",
+          "symptoms": "Mabilog na lubog na itim na sugat sa bunga na may kulay rosas na spores",
+          "prevention": "Bawasan ang basang dahon; alisin agad ang mga nabubulok na bunga sa taniman",
+          "remedy": "Copper fungicide o bio-fungicide (Bacillus subtilis)"
+        }
+      ],
+      "farmingTip": "Tutukan ang PAGASA weather warnings. Siguraduhing ligtas ang mga patubig at may plano sa emergency harvest."
+    },
+    {
+      "month": 8,
+      "monthName": "Agosto (August)",
+      "season": "Habagat / Peak Monsoon Rain",
+      "highRiskPests": [
+        {
+          "pestName": "Fall Armyworm (Harabas) sa Mais",
+          "crop": "Mais (Wet Season Crop)",
+          "riskLevel": "Napakataas",
+          "symptoms": "Butas-butas na dahon na may pulbos na dumi sa gitnang talbos",
+          "prevention": "Magtanim ng border crops gaya ng napier grass para ilihis ang insekto",
+          "remedy": "Ilagay ang abo at buhangin sa talbos; mag-spray ng Bt o Emamectin benzoate ayon sa gabay ng DA"
+        },
+        {
+          "pestName": "Bacterial Stalk & Heart Rot",
+          "crop": "Mais, Saging",
+          "riskLevel": "Mataas dahil sa baha at moisture",
+          "symptoms": "Mabahong bulok na ubod ng puno, madaling matumba",
+          "prevention": "Siguraduhing mabilis maalis ang tubig-baha sa bukid",
+          "remedy": "Tanggalin at ibaon ang apektadong puno upang hindi kumalat sa katabi"
+        }
+      ],
+      "farmingTip": "Agosto sa Batangas at Central Luzon: Kritikal na yugto ng mais at palay. I-monitor ang Harabas araw-araw!"
+    },
+    {
+      "month": 9,
+      "monthName": "Setyembre (September)",
+      "season": "Late Habagat / Typhoon Peak",
+      "highRiskPests": [
+        {
+          "pestName": "Rice Bug (Atangya / Leptocorisa oratorius)",
+          "crop": "Palay (Milking stage)",
+          "riskLevel": "Napakataas",
+          "symptoms": "Mabahong amoy sa bukid, basyo o may itim na marka ang butil ng palay",
+          "prevention": "Panatilihing malinis ang pilapil sa mga damong ligaw",
+          "remedy": "Maglagay ng bitag na may bulok na alimasag/karne sa gilid; mag-spray ng sili-bawang sa gabi"
+        }
+      ],
+      "farmingTip": "Pag-aani ng maagang tanim na palay. Siguraduhing may maayos na bilaran o solar dryer / mechanical dryer."
+    },
+    {
+      "month": 10,
+      "monthName": "Oktubre (October)",
+      "season": "Transition to Amihan",
+      "highRiskPests": [
+        {
+          "pestName": "Rats (Daga ng Bukid)",
+          "crop": "Palay, Mais, Gulay bago anihin",
+          "riskLevel": "Mataas",
+          "symptoms": "Pinutol na puno ng palay sa gitna ng bukid (parang bilog na espasyo)",
+          "prevention": "Community rat hunting (Bayanihan panghuhuli); Linisin ang mga pilapil",
+          "remedy": "TBS (Trap Barrier System) na may plastic sheeting at multi-catch traps"
+        }
+      ],
+      "farmingTip": "Paghahanda ng lupa para sa second crop o high-value cash crops gaya ng sibuyas, pakwan, at talong."
+    },
+    {
+      "month": 11,
+      "monthName": "Nobyembre (November)",
+      "season": "Amihan (Simula ng Malamig na Hangin)",
+      "highRiskPests": [
+        {
+          "pestName": "Whiteflies & Aphids",
+          "crop": "Talong, Kamatis, Sili",
+          "riskLevel": "Mataas",
+          "symptoms": "Pangungulot ng dahon, madilaw na mosaic pattern (virus vector)",
+          "prevention": "Dilaw na sticky traps sa taas ng canopy ng halaman",
+          "remedy": "Neem oil emulsion + potassium soap; spray tuwing 4 na araw"
+        }
+      ],
+      "farmingTip": "Pinakamainam na buwan para sa pagpupunla ng sibuyas sa Central Luzon at Mindoro."
+    },
+    {
+      "month": 12,
+      "monthName": "Disyembre (December)",
+      "season": "Peak Amihan (Cool Dry Season)",
+      "highRiskPests": [
+        {
+          "pestName": "Purple Blotch & Twister",
+          "crop": "Sibuyas, Bawang",
+          "riskLevel": "Mataas",
+          "symptoms": "Lila o purpurang sugat sa dahon na nagdudulot ng pagpilipit",
+          "prevention": "Crop rotation; huwag magtanim ng sibuyas sa dating taniman ng sibuyas",
+          "remedy": "Trichoderma drench sa lupa; Mancozeb o bio-fungicide spray"
+        }
+      ],
+      "farmingTip": "Magandang panahon para sa high-value gulay. Alagaan ang patubig sa pamamagitan ng drip irrigation o furrow."
+    }
+  ]
+}
