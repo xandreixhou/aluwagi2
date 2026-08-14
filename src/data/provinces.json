@@ -1,0 +1,144 @@
+{
+  "provinces": [
+    {
+      "name": "Batangas",
+      "region": "CALABARZON (Region IV-A)",
+      "island": "Luzon",
+      "lat": 13.7565,
+      "lon": 121.0583,
+      "keyCrops": ["Mais (Corn)", "Kape (Kapeng Barako)", "Tubo (Sugarcane)", "Saging"],
+      "majorTradingPost": "Batangas City Public Market & Tanauan Agri Market",
+      "soilType": "Volcanic Loam / Clay Loam"
+    },
+    {
+      "name": "Nueva Ecija",
+      "region": "Central Luzon (Region III - Rice Granary)",
+      "island": "Luzon",
+      "lat": 15.5786,
+      "lon": 120.9754,
+      "keyCrops": ["Palay (Rice)", "Sibuyas (Red Onion)", "Mais", "Gulay"],
+      "majorTradingPost": "San Jose City & Cabanatuan Trading Center",
+      "soilType": "Alluvial Clay Loam"
+    },
+    {
+      "name": "Isabela",
+      "region": "Cagayan Valley (Region II)",
+      "island": "Luzon",
+      "lat": 16.9754,
+      "lon": 121.8107,
+      "keyCrops": ["Mais (Yellow Corn Capital)", "Palay", "Tobacco", "Cassava"],
+      "majorTradingPost": "Santiago City & Cauayan Agri Terminal",
+      "soilType": "Rich River Loam"
+    },
+    {
+      "name": "Benguet",
+      "region": "Cordillera Administrative Region (CAR)",
+      "island": "Luzon",
+      "lat": 16.4023,
+      "lon": 120.5960,
+      "keyCrops": ["Repolyo (Cabbage)", "Karot (Carrot)", "Patatas", "Sayote", "Strawberries"],
+      "majorTradingPost": "Benguet Agri-Pinoy Trading Center (BAPTC) & La Trinidad",
+      "soilType": "Highland Mountain Loam"
+    },
+    {
+      "name": "Pangasinan",
+      "region": "Ilocos Region (Region I)",
+      "island": "Luzon",
+      "lat": 15.9281,
+      "lon": 120.3340,
+      "keyCrops": ["Mangga (Carabao Mango)", "Palay", "Talong", "Sili", "Bawang"],
+      "majorTradingPost": "Urdaneta City Agri Trading Post & Dagupan Market",
+      "soilType": "Sandy Clay Loam"
+    },
+    {
+      "name": "Quezon",
+      "region": "CALABARZON (Region IV-A)",
+      "island": "Luzon",
+      "lat": 14.0202,
+      "lon": 121.9234,
+      "keyCrops": ["Niyog (Coconut)", "Palay", "Sariaya Highland & Lowland Veggies"],
+      "majorTradingPost": "Sentro ng Pamilihan ng Produktong Agrikultura (Sariaya Quezon)",
+      "soilType": "Clay Loam / Coastal Sandy Loam"
+    },
+    {
+      "name": "Iloilo",
+      "region": "Western Visayas (Region VI)",
+      "island": "Visayas",
+      "lat": 10.7202,
+      "lon": 122.5621,
+      "keyCrops": ["Palay", "Tubo", "Mais", "Mangga"],
+      "majorTradingPost": "Iloilo Terminal Market (Super)",
+      "soilType": "Alluvial Loam"
+    },
+    {
+      "name": "Cebu",
+      "region": "Central Visayas (Region VII)",
+      "island": "Visayas",
+      "lat": 10.3157,
+      "lon": 123.8854,
+      "keyCrops": ["Mais (White Corn)", "Gulay sa Dalaguete (Little Baguio)", "Mangga", "Kamoteng Kahoy"],
+      "majorTradingPost": "Carbon Market Cebu City & Mantalongon Dalaguete",
+      "soilType": "Coralline Limestone / Clay Loam"
+    },
+    {
+      "name": "Leyte",
+      "region": "Eastern Visayas (Region VIII)",
+      "island": "Visayas",
+      "lat": 11.0050,
+      "lon": 124.6075,
+      "keyCrops": ["Palay", "Niyog", "Abaca", "Kamoteng Baging"],
+      "majorTradingPost": "Ormoc City & Tacloban Supermarket",
+      "soilType": "Volcanic / Clay Loam"
+    },
+    {
+      "name": "Bukidnon",
+      "region": "Northern Mindanao (Region X)",
+      "island": "Mindanao",
+      "lat": 8.0560,
+      "lon": 125.0210,
+      "keyCrops": ["Pinya (Pineapple)", "Saging", "Mais", "Kape", "Highland Veggies"],
+      "majorTradingPost": "Malaybalay & Valencia City Trading Post",
+      "soilType": "Fertile Deep Volcanic Soils"
+    },
+    {
+      "name": "Davao del Sur",
+      "region": "Davao Region (Region XI)",
+      "island": "Mindanao",
+      "lat": 6.7492,
+      "lon": 125.3572,
+      "keyCrops": ["Saging (Cavendish & Saba)", "Durian", "Cacao", "Niyog", "Gulay"],
+      "majorTradingPost": "Bankerohan Public Market & Bagsakan Center Davao",
+      "soilType": "Loamy Volcanic Soil"
+    },
+    {
+      "name": "Cotabato (North Cotabato)",
+      "region": "SOCCSKSARGEN (Region XII)",
+      "island": "Mindanao",
+      "lat": 7.1500,
+      "lon": 124.8500,
+      "keyCrops": ["Palay", "Goma (Rubber)", "Mais", "Saging", "Prutas"],
+      "majorTradingPost": "Kidapawan City & Midsayap Trading Hub",
+      "soilType": "River Basin Clay Loam"
+    },
+    {
+      "name": "Occidental Mindoro",
+      "region": "MIMAROPA (Region IV-B)",
+      "island": "Luzon",
+      "lat": 13.0722,
+      "lon": 120.7816,
+      "keyCrops": ["Palay", "Sibuyas (Onion Capital of MIMAROPA)", "Bawang", "Pakwan"],
+      "majorTradingPost": "San Jose Market & Mamburao Port",
+      "soilType": "Sandy Loam to Clay Loam"
+    },
+    {
+      "name": "Camarines Sur",
+      "region": "Bicol Region (Region V)",
+      "island": "Luzon",
+      "lat": 13.6218,
+      "lon": 123.1948,
+      "keyCrops": ["Palay", "Niyog", "Pili Nut", "Sili (Bicol Express)"],
+      "majorTradingPost": "Naga City People's Mall & Pili Bagsakan",
+      "soilType": "Rich Alluvial & Volcanic Soil"
+    }
+  ]
+}

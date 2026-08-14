@@ -1,0 +1,7 @@
+{
+  "name": "AnluwagiFarm - AI Farming Companion",
+  "description": "Ang AI na kapitbahay ng magsasaka: Philippine AI farming companion providing localized crop advice, real-time weather alerts, DA Bantay Presyo market prices, and pest diagnosis in Tagalog, Bisaya, and Ilokano.",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+

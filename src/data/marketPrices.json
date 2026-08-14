@@ -1,0 +1,188 @@
+{
+  "updatedDate": "2026-08-14",
+  "source": "Department of Agriculture - Agribusiness and Marketing Assistance Service (DA-AMAS) Bantay Presyo",
+  "commodities": [
+    {
+      "id": "palay_dry",
+      "commodity": "Palay (Dry / Malinis)",
+      "category": "Grains",
+      "unit": "kg",
+      "farmgatePrice": 22.50,
+      "wholesalePrice": 27.00,
+      "prevDayFarmgate": 21.80,
+      "change": 0.70,
+      "trend": "up",
+      "advice": "Tumaas ang presyo dahil sa pagsisimula ng bilihan ng NFA at mga pribadong millers. Magandang magbenta sa 22.50-23.50/kg.",
+      "sellOrHold": "SELL_PARTIAL",
+      "markets": [
+        {"marketName": "Nueva Ecija Rice Millers Hub", "price": 23.00},
+        {"marketName": "Isabela Grains Terminal", "price": 22.50},
+        {"marketName": "Bocaue Bulacan Rice Bagsakan", "price": 24.00},
+        {"marketName": "Iloilo Pototan Trading Post", "price": 22.00}
+      ],
+      "history30d": [
+        {"date": "Hul 15", "price": 20.00},
+        {"date": "Hul 22", "price": 20.50},
+        {"date": "Hul 29", "price": 21.00},
+        {"date": "Ago 05", "price": 21.80},
+        {"date": "Ago 14", "price": 22.50}
+      ]
+    },
+    {
+      "id": "mais_yellow",
+      "commodity": "Mais (Yellow Corn Grain - Feed Quality)",
+      "category": "Grains",
+      "unit": "kg",
+      "farmgatePrice": 18.20,
+      "wholesalePrice": 22.50,
+      "prevDayFarmgate": 18.00,
+      "change": 0.20,
+      "trend": "up",
+      "advice": "Matatag ang demand mula sa feedmills sa Batangas at Bulacan. Kung tuyo (14% moisture content), huwag ibenta nang palugi sa ilalim ng P18.",
+      "sellOrHold": "HOLD",
+      "markets": [
+        {"marketName": "Batangas Feedmill Hub (Lipa/Tanauan)", "price": 18.80},
+        {"marketName": "Isabela Corn Center", "price": 18.00},
+        {"marketName": "Bukidnon Feed Processing", "price": 17.90},
+        {"marketName": "Divisoria Grain Section", "price": 23.00}
+      ],
+      "history30d": [
+        {"date": "Hul 15", "price": 17.20},
+        {"date": "Hul 22", "price": 17.50},
+        {"date": "Hul 29", "price": 17.80},
+        {"date": "Ago 05", "price": 18.00},
+        {"date": "Ago 14", "price": 18.20}
+      ]
+    },
+    {
+      "id": "sibuyas_pula",
+      "commodity": "Sibuyas na Pula (Local Red Onion)",
+      "category": "High Value Vegetables",
+      "unit": "kg",
+      "farmgatePrice": 75.00,
+      "wholesalePrice": 95.00,
+      "prevDayFarmgate": 80.00,
+      "change": -5.00,
+      "trend": "down",
+      "advice": "Bumaba nang bahagya dahil sa pagpasok ng mga stock mula sa cold storage. Kung may access sa cold storage, i-hold; kung sariwa, ibenta na agad bago mabulok.",
+      "sellOrHold": "SELL_NOW",
+      "markets": [
+        {"marketName": "Divisoria Bagsakan (Manila)", "price": 120.00},
+        {"marketName": "Balintawak Wholesale Market", "price": 115.00},
+        {"marketName": "BAPTC La Trinidad Benguet", "price": 95.00},
+        {"marketName": "San Jose Nueva Ecija Cold Hub", "price": 75.00}
+      ],
+      "history30d": [
+        {"date": "Hul 15", "price": 90.00},
+        {"date": "Hul 22", "price": 88.00},
+        {"date": "Hul 29", "price": 84.00},
+        {"date": "Ago 05", "price": 80.00},
+        {"date": "Ago 14", "price": 75.00}
+      ]
+    },
+    {
+      "id": "kamatis",
+      "commodity": "Kamatis (Tomato)",
+      "category": "Vegetables",
+      "unit": "kg",
+      "farmgatePrice": 45.00,
+      "wholesalePrice": 65.00,
+      "prevDayFarmgate": 38.00,
+      "change": 7.00,
+      "trend": "up",
+      "advice": "Mataas ang demand dahil sa nabawasang suplay dulot ng mga pag-ulan sa Nueva Vizcaya at Quezon. Magandang magbenta sa P45-P50/kg.",
+      "sellOrHold": "SELL_NOW",
+      "markets": [
+        {"marketName": "Balintawak Cloverleaf", "price": 75.00},
+        {"marketName": "Sariaya Sentro ng Pamilihan (Quezon)", "price": 50.00},
+        {"marketName": "BAPTC Benguet", "price": 48.00},
+        {"marketName": "Carbon Market Cebu", "price": 70.00}
+      ],
+      "history30d": [
+        {"date": "Hul 15", "price": 28.00},
+        {"date": "Hul 22", "price": 32.00},
+        {"date": "Hul 29", "price": 35.00},
+        {"date": "Ago 05", "price": 38.00},
+        {"date": "Ago 14", "price": 45.00}
+      ]
+    },
+    {
+      "id": "talong",
+      "commodity": "Talong (Eggplant)",
+      "category": "Vegetables",
+      "unit": "kg",
+      "farmgatePrice": 38.00,
+      "wholesalePrice": 55.00,
+      "prevDayFarmgate": 35.00,
+      "change": 3.00,
+      "trend": "up",
+      "advice": "Magandang presyo para sa talong mula Pangasinan at Laguna. Siguraduhing maayos ang packaging at walang turok ng borer para sa Class A rating.",
+      "sellOrHold": "SELL_NOW",
+      "markets": [
+        {"marketName": "Divisoria Veggie Section", "price": 60.00},
+        {"marketName": "Tanauan Agri Trading Post Batangas", "price": 42.00},
+        {"marketName": "Urdaneta Pangasinan", "price": 38.00},
+        {"marketName": "Davao Bankerohan", "price": 50.00}
+      ],
+      "history30d": [
+        {"date": "Hul 15", "price": 25.00},
+        {"date": "Hul 22", "price": 28.00},
+        {"date": "Hul 29", "price": 32.00},
+        {"date": "Ago 05", "price": 35.00},
+        {"date": "Ago 14", "price": 38.00}
+      ]
+    },
+    {
+      "id": "sili_labuyo",
+      "commodity": "Sili (Labuyo / Hot Pepper)",
+      "category": "Spices",
+      "unit": "kg",
+      "farmgatePrice": 140.00,
+      "wholesalePrice": 190.00,
+      "prevDayFarmgate": 130.00,
+      "change": 10.00,
+      "trend": "up",
+      "advice": "Mataas ang presyo ng sili labuyo dahil sa ulan at limitadong harvest. Mainam anihin nang may tangkay para tumagal ang freshness.",
+      "sellOrHold": "SELL_NOW",
+      "markets": [
+        {"marketName": "Balintawak Spice Section", "price": 220.00},
+        {"marketName": "Divisoria Commercial", "price": 210.00},
+        {"marketName": "Sariaya Bagsakan", "price": 150.00},
+        {"marketName": "Cebu Carbon Market", "price": 200.00}
+      ],
+      "history30d": [
+        {"date": "Hul 15", "price": 100.00},
+        {"date": "Hul 22", "price": 115.00},
+        {"date": "Hul 29", "price": 125.00},
+        {"date": "Ago 05", "price": 130.00},
+        {"date": "Ago 14", "price": 140.00}
+      ]
+    },
+    {
+      "id": "ampalaya",
+      "commodity": "Ampalaya (Bitter Gourd)",
+      "category": "Vegetables",
+      "unit": "kg",
+      "farmgatePrice": 52.00,
+      "wholesalePrice": 75.00,
+      "prevDayFarmgate": 50.00,
+      "change": 2.00,
+      "trend": "up",
+      "advice": "Mataas at matatag ang presyo. Anihin nang hindi pa sobrang hinog (matingkad na berde at makintab).",
+      "sellOrHold": "SELL_NOW",
+      "markets": [
+        {"marketName": "Divisoria", "price": 85.00},
+        {"marketName": "Tanauan Batangas", "price": 55.00},
+        {"marketName": "San Jose City Nueva Ecija", "price": 52.00},
+        {"marketName": "Bacolod Central Market", "price": 75.00}
+      ],
+      "history30d": [
+        {"date": "Hul 15", "price": 40.00},
+        {"date": "Hul 22", "price": 44.00},
+        {"date": "Hul 29", "price": 48.00},
+        {"date": "Ago 05", "price": 50.00},
+        {"date": "Ago 14", "price": 52.00}
+      ]
+    }
+  ]
+}
