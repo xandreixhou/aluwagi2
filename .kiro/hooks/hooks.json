@@ -1,0 +1,32 @@
+{
+  "hooks": [
+    {
+      "name": "Language Compliance Check",
+      "event": "agent:response",
+      "description": "After every agent response, checks that output is in Tagalog or Bisaya. If English is detected, flags it and triggers a re-run.",
+      "prompt": "Check this agent response: {{response}}. Is it primarily in Tagalog or Bisaya? If it contains more than 20% English words (excluding crop/technical terms), return FAIL with the offending sentences. If it passes, return OK.",
+      "onFail": "Re-run the agent with this addition to the system prompt: 'IMPORTANT: Sumagot ka LAMANG sa Tagalog. Bawal ang English.'"
+    },
+    {
+      "name": "Crop Data Validator",
+      "event": "file:save",
+      "pattern": "src/data/*.json",
+      "description": "When crop JSON files are saved, validates structure — checks for missing fields, null prices, or outdated pest months.",
+      "prompt": "Validate this crop data JSON file: {{file_content}}. Check for: missing required fields (plant_months, harvest_days, common_pests, fertilizer), null or empty values, pest months outside 1-12 range. Report any issues found."
+    },
+    {
+      "name": "Auto Test Generator",
+      "event": "file:save",
+      "pattern": "src/agents/*.ts",
+      "description": "When any agent file is saved, auto-generates a unit test file if one doesn't exist yet.",
+      "prompt": "Generate a unit test file for this agent: {{file_content}}. Include: 3 sample Filipino farmer queries, expected response language check (Tagalog), expected response length check (under 200 words), error handling test. Save to src/agents/__tests__/{{filename}}.test.ts"
+    },
+    {
+      "name": "SMS Length Validator",
+      "event": "agent:response",
+      "condition": "channel === 'sms'",
+      "description": "Ensures SMS responses are under 160 characters. Triggers compression if too long.",
+      "prompt": "Check if this SMS response is under 160 characters: {{sms_response}}. If over, compress it to the most important information while keeping it in Tagalog. Return the compressed version."
+    }
+  ]
+}

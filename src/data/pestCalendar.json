@@ -1,0 +1,14 @@
+{
+  "1":  ["fruit_fly", "aphids", "powdery_mildew"],
+  "2":  ["fruit_fly", "aphids", "thrips"],
+  "3":  ["fruit_fly", "whitefly", "thrips"],
+  "4":  ["whitefly", "fruit_fly"],
+  "5":  ["stem_borer", "whitefly"],
+  "6":  ["stem_borer", "blast"],
+  "7":  ["stem_borer", "blast", "armyworm"],
+  "8":  ["armyworm", "stem_borer", "bacterial_wilt"],
+  "9":  ["armyworm", "stem_borer", "rice_bug"],
+  "10": ["rice_bug", "sheath_blight", "downy_mildew"],
+  "11": ["sheath_blight", "purple_blotch", "downy_mildew"],
+  "12": ["purple_blotch", "thrips"]
+}

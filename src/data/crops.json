@@ -1,0 +1,52 @@
+{
+  "mais": {
+    "tagalog_name": "Mais",
+    "plant_months": [5, 6, 7, 8, 9, 10],
+    "harvest_days": 90,
+    "common_pests": ["armyworm", "stem_borer", "corn_earworm"],
+    "fertilizer": "Urea 46-0-0, 1 bag per 10 ektarya sa 30 at 45 araw pagkatapos ng pagtatanim",
+    "water_needs": "Regular — sensitibo sa tagtuyot sa flowering stage",
+    "provinces": ["Isabela", "Bukidnon", "South Cotabato", "Nueva Ecija"],
+    "market_name": "Mais (white/yellow corn)"
+  },
+  "palay": {
+    "tagalog_name": "Palay (Bigas)",
+    "plant_months": [6, 7, 11, 12],
+    "harvest_days": 120,
+    "common_pests": ["stem_borer", "rice_bug", "blast", "sheath_blight"],
+    "fertilizer": "Complete 14-14-14, 1 bag per ektarya sa pagtatanim. Urea sa booting stage.",
+    "water_needs": "Kailangan ng patubig — 5cm depth habang lumalaki",
+    "provinces": ["Nueva Ecija", "Pampanga", "Laguna", "Iloilo"],
+    "market_name": "Palay (clean, dry)"
+  },
+  "kamatis": {
+    "tagalog_name": "Kamatis",
+    "plant_months": [1, 2, 3, 9, 10, 11],
+    "harvest_days": 75,
+    "common_pests": ["fruit_borer", "whitefly", "bacterial_wilt"],
+    "fertilizer": "Complete fertilizer + calcium. Spray foliar every 2 weeks.",
+    "water_needs": "Regular pero huwag sobra — prone sa cracking kung irregular ang tubig",
+    "provinces": ["Benguet", "Nueva Vizcaya", "Bukidnon"],
+    "market_name": "Kamatis (round)"
+  },
+  "ampalaya": {
+    "tagalog_name": "Ampalaya",
+    "plant_months": [1, 2, 3, 4, 9, 10, 11],
+    "harvest_days": 60,
+    "common_pests": ["aphids", "fruit_fly", "powdery_mildew"],
+    "fertilizer": "14-14-14 sa pagtatanim, urea pagkatapos ng 3 linggo",
+    "water_needs": "Moderate — kailangan ng trellis para sa vines",
+    "provinces": ["Pangasinan", "Ilocos Norte", "Laguna"],
+    "market_name": "Ampalaya"
+  },
+  "sibuyas": {
+    "tagalog_name": "Sibuyas",
+    "plant_months": [10, 11, 12, 1],
+    "harvest_days": 100,
+    "common_pests": ["thrips", "downy_mildew", "purple_blotch"],
+    "fertilizer": "High potassium fertilizer — 0-0-60 sa bulb development stage",
+    "water_needs": "Regular pero bawasan bago anihin para matuyo ang balat",
+    "provinces": ["Nueva Ecija", "Ilocos Norte", "Ilocos Sur"],
+    "market_name": "Sibuyas Tagalog"
+  }
+}
