@@ -1,5 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Header } from './components/Header';
+import { AuthScreen } from './components/AuthScreen';
 import { ChatAdvisor } from './components/ChatAdvisor';
 import { CropScannerModal } from './components/CropScannerModal';
 import { WeatherWidget } from './components/WeatherWidget';
@@ -18,8 +19,23 @@ export default function App() {
   const [isAudioMuted, setIsAudioMuted] = useState<boolean>(false);
   const [isDemoModalOpen, setIsDemoModalOpen] = useState<boolean>(false);
   const [injectedChatQuery, setInjectedChatQuery] = useState<string | undefined>(undefined);
+  const [currentUser, setCurrentUser] = useState<any>(null);
+  const [isAuthenticated, setIsAuthenticated] = useState<boolean>(false);
 
   const provinces = provincesData.provinces as ProvinceLocation[];
+
+  const handleLogin = (user: any) => {
+    setCurrentUser(user);
+    setIsAuthenticated(true);
+    // Apply user preferences if they registered with them
+    if (user?.province) setSelectedProvince(user.province);
+    if (user?.preferredLanguage) setLanguage(user.preferredLanguage);
+  };
+
+  const handleLogout = () => {
+    setCurrentUser(null);
+    setIsAuthenticated(false);
+  };
 
   const handleRunDemoQuery = (query: string) => {
     setActiveTab('chat');
@@ -32,6 +48,10 @@ export default function App() {
   };
 
   return (
+    <>
+      {!isAuthenticated ? (
+        <AuthScreen provinces={provinces} onLogin={handleLogin} />
+      ) : (
     <div className="min-h-screen bg-slate-100 text-slate-900 flex flex-col font-sans selection:bg-emerald-200 selection:text-emerald-900">
       {/* Global Application Header */}
       <Header
@@ -115,5 +135,7 @@ export default function App() {
         }}
       />
     </div>
+      )}
+    </>
   );
 }

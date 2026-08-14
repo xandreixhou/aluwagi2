@@ -7,6 +7,7 @@ import { fetchProvinceWeather } from './src/agents/weatherAgent.js';
 import { getMarketCommodities, calculateProfitProjection, getCommodityPriceInfo } from './src/agents/marketPriceAgent.js';
 import { diagnoseCropImage } from './src/agents/pestDiagnosisAgent.js';
 import { logSMS, getSMSLogs, compressToSMS, parseSemaphoreInbound } from './src/agents/smsRelayAgent.js';
+import { registerUser, loginUser, getAllUsers } from './src/agents/authAgent.js';
 import cropsData from './src/data/crops.json' with { type: 'json' };
 import pestCalendarData from './src/data/pestCalendar.json' with { type: 'json' };
 import provincesData from './src/data/provinces.json' with { type: 'json' };
@@ -210,6 +211,45 @@ async function startServer() {
   // 10. SMS Logs
   app.get('/api/sms-logs', (req, res) => {
     res.json(getSMSLogs());
+  });
+
+  // 11. Auth - Register
+  app.post('/api/auth/register', (req, res) => {
+    try {
+      const { fullName, province, phoneNumber, password, preferredLanguage, primaryCrop } = req.body;
+      const result = registerUser({ fullName, province, phoneNumber, password, preferredLanguage, primaryCrop });
+
+      if (!result.success) {
+        return res.status(400).json({ error: result.error });
+      }
+
+      res.status(201).json({ success: true, user: result.user });
+    } catch (error: any) {
+      console.error('Registration error:', error);
+      res.status(500).json({ error: 'Hindi nagtagumpay ang pagpaparehistro. Subukang muli.' });
+    }
+  });
+
+  // 12. Auth - Login
+  app.post('/api/auth/login', (req, res) => {
+    try {
+      const { phoneNumber, password } = req.body;
+      const result = loginUser({ phoneNumber, password });
+
+      if (!result.success) {
+        return res.status(401).json({ error: result.error });
+      }
+
+      res.json({ success: true, user: result.user });
+    } catch (error: any) {
+      console.error('Login error:', error);
+      res.status(500).json({ error: 'Hindi nagtagumpay ang pag-login. Subukang muli.' });
+    }
+  });
+
+  // 13. Auth - Get all users (admin/demo)
+  app.get('/api/auth/users', (req, res) => {
+    res.json({ users: getAllUsers() });
   });
 
   // 11. TTS Audio Generation via Gemini TTS (with graceful fallback)

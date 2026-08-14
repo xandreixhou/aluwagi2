@@ -1,219 +1,120 @@
-# 🌾 AnluwagiFarm — Pitch Deck
-
-## Ang AI na Kapitbahay ng Magsasaka
-*AI Farming Companion for Filipino Smallholder Farmers*
+# 🌾 AnluwagiFarm — Pitch Deck (3-4 Minute Presentation)
 
 ---
 
-## 🎯 Slide 1: The Problem
+## Slide 1: Hook (0:00 - 0:20)
 
-**53% of Filipinos depend on agriculture — yet small farmers are left behind.**
+**"53% ng mga Pilipino ay nakasalalay sa agrikultura."**
 
-- **10.9 million Filipino farmers** lack access to timely, localized farming information
-- Pest outbreaks (like Fall Armyworm) destroy 20-40% of crops before farmers know what's happening
-- Farmers sell crops at **30-50% below fair market price** due to lack of price transparency
-- Weather-related crop loss costs Filipino agriculture **₱15-20 billion annually**
-- Extension workers are overstretched: **1 agriculturist per 1,000+ farmers**
-- Information exists — but it's in English, buried in government websites, and not actionable
+But our 10.9 million small farmers make life-or-death decisions every day — when to spray, when to sell, what to plant — **based on guesswork.**
 
-**The result:** Filipino farmers make critical decisions (when to spray, when to sell, what to plant) based on guesswork.
+- 1 government agriculturist per 1,000+ farmers
+- Pest outbreaks destroy 20-40% of crops before farmers even know what hit them
+- Farmers lose 30-50% of potential income selling at the wrong time
 
----
-
-## 💡 Slide 2: The Solution — AnluwagiFarm
-
-**An AI-powered farming companion that speaks to farmers like a knowledgeable neighbor (kapitbahay).**
-
-AnluwagiFarm gives every Filipino farmer a personal agricultural advisor via:
-- 📱 **Mobile chat app** — rich, visual interface with weather, prices, and pest alerts
-- 📩 **SMS** — works on basic phones with no internet (160-character compressed AI advice)
-
-**In their own language:** Tagalog, Bisaya/Cebuano, Ilokano, or English.
+**What if every farmer had a knowledgeable neighbor available 24/7?**
 
 ---
 
-## ⚙️ Slide 3: How It Works — Multi-Agent AI Architecture
+## Slide 2: The Solution (0:20 - 1:00)
 
-```
-Farmer's Question
-       ↓
-┌──────────────────────────────────────┐
-│         🧠 CropAdvisor Agent         │  ← Main brain: coordinates all agents
-│         (Gemini 3.7 Flash)           │
-├──────────────────────────────────────┤
-│  ⛅ Weather    │  🏷️ Market Price    │  ← Real-time data agents
-│  Agent         │  Agent              │
-│  (Open-Meteo)  │  (DA Bantay Presyo) │
-├──────────────────────────────────────┤
-│  🛡️ Pest/Disease  │  📩 SMS Relay   │  ← Specialist agents
-│  Agent (Vision AI) │  Agent (160chr) │
-└──────────────────────────────────────┘
-       ↓
-Personalized, localized farming advice
-in Tagalog/Bisaya — under 200 words
-```
+**AnluwagiFarm — Ang AI na kapitbahay ng magsasaka.**
 
-**One question activates all agents simultaneously:**
+A multi-agent AI farming companion that gives personalized crop advice in Tagalog, Bisaya, or Ilokano — via mobile app **or SMS** for basic phones.
+
+**One question activates 5 AI agents:**
+
 > "Magsasaka ako sa Batangas. Mais ang pananim ko. Ano ang dapat kong gawin ngayong Agosto?"
 
-**Returns:**
-- 🌱 Crop-specific fertilizer schedule (Urea side-dressing at 25-30 DAP)
-- ⛅ Live weather + spray safety advisory for their province
-- 🛡️ Fall Armyworm alert with organic remedies
-- 🏷️ DA farmgate price (₱18.20/kg) + sell/hold recommendation
-- 📩 SMS-ready 156-character summary
+The farmer gets back:
+- 🌱 Exact fertilizer schedule for their crop stage
+- ⛅ Live weather for their province + spray safety alert
+- 🛡️ Fall Armyworm warning with organic remedies
+- 🏷️ DA farmgate price (₱18.20/kg) + sell or hold advice
+- 📩 All of this compressed to 160 characters for SMS users
 
 ---
 
-## 📸 Slide 4: Key Features
+## Slide 3: Live Demo (1:00 - 2:00)
 
-| Feature | Description |
-|---------|-------------|
-| **AI Chat Advisor** | Multi-agent crop advice in Filipino languages |
-| **Crop Scanner** | Take a photo → AI diagnoses pest/disease with remedies |
-| **Weather Widget** | 7-day forecast with farming-specific alerts per province |
-| **Bantay Presyo** | Real-time DA market prices + profit projection calculator |
-| **Farm Logbook** | Track planting, expenses, harvests, and income |
-| **Crop Calendar** | Month-by-month planting guide with pest risk levels |
-| **SMS Mode** | Full AI advice via text message for basic phone users |
-| **Voice/TTS** | AI reads advice aloud for farmers with limited literacy |
+**[Open app: https://anluwagi-farm-production.up.railway.app]**
 
----
+1. **Chat:** Type a farming question → show multi-agent response in Tagalog
+2. **Crop Scanner:** Upload a photo → AI identifies pest/disease + remedies
+3. **Bantay Presyo:** Real-time DA market prices with trend charts
+4. **Weather:** 7-day forecast with farming-specific advisory
+5. **SMS Simulator:** Same AI, compressed to 156 characters for basic phones
 
-## 🌍 Slide 5: Market Opportunity
-
-| Metric | Value |
-|--------|-------|
-| Total Filipino farmers | **10.9 million** |
-| Smartphone penetration (rural PH) | **67%** (growing) |
-| Basic phone / SMS-only users | **~3 million farmers** |
-| Average farm size | **1.3 hectares** |
-| Annual crop loss to pests/weather | **₱15-20 billion** |
-| Addressable market (precision ag tools) | **$2.3B in SEA by 2028** |
-
-**Our edge:** We reach the 33% on basic phones via SMS — no competitor does this.
+*"Kahit walang internet, may kapitbahay ka."*
 
 ---
 
-## 🏆 Slide 6: Competitive Advantage
+## Slide 4: Why Us / Competitive Edge (2:00 - 2:30)
 
-| Feature | AnluwagiFarm | Generic AI (ChatGPT) | DA Extension | Existing Agri Apps |
-|---------|:---:|:---:|:---:|:---:|
-| Filipino language native | ✅ | ❌ (English-first) | ✅ | Partial |
-| SMS support (no internet) | ✅ | ❌ | ❌ | ❌ |
-| Real-time PH weather | ✅ | ❌ | ❌ | Some |
-| DA Bantay Presyo integrated | ✅ | ❌ | Manual | ❌ |
-| Pest diagnosis via photo | ✅ | ❌ | In-person only | ❌ |
-| Philippine crop knowledge base | ✅ Deep (7 crops, pest calendar) | Generic | ✅ | Shallow |
-| Free for farmers | ✅ | ❌ ($20/mo) | ✅ | Freemium |
+| | AnluwagiFarm | ChatGPT | DA Extension |
+|--|:---:|:---:|:---:|
+| Filipino-first language | ✅ | ❌ | ✅ |
+| Works via SMS (no internet) | ✅ | ❌ | ❌ |
+| Real-time PH weather + DA prices | ✅ | ❌ | Manual |
+| Pest diagnosis via photo | ✅ | ❌ | In-person |
+| Free for farmers | ✅ | $20/mo | ✅ |
 
----
-
-## 📊 Slide 7: Traction & Validation
-
-- ✅ **Working prototype** deployed and live
-- ✅ **7 Philippine crops** with deep knowledge base (palay, mais, talong, kamatis, sibuyas, sili, ampalaya)
-- ✅ **20 provinces** covered with geo-located weather data
-- ✅ **Real DA market prices** with sell/hold AI recommendations
-- ✅ **Multi-language support** — Tagalog, Cebuano, Ilokano
-- ✅ **SMS pipeline** tested with Semaphore PH API
+**Our moat:** We reach the 3 million farmers on basic phones that no competitor can touch.
 
 ---
 
-## 💰 Slide 8: Business Model
+## Slide 5: Tech & Traction (2:30 - 3:00)
 
-**Phase 1 (Now): Free for farmers — build user base**
-- Revenue: Partnerships with fertilizer/seed companies for targeted recommendations
-- DA/LGU partnerships for extension service augmentation
+**Built in 8 hours** using Kiro AI IDE + Google Gemini 3.7 Flash
 
-**Phase 2: Value-added services**
-- Crop insurance data (weather + farm log = risk scoring)
-- Premium market alerts (real-time price notifications)
-- Bulk SMS packages for farmer cooperatives
-- Agri-input marketplace (seed, fertilizer, tools)
+- 7 Philippine crops with deep knowledge base
+- 20 provinces with geo-located weather
+- Real DA Bantay Presyo market data
+- Multi-language: Tagalog, Cebuano, Ilokano
+- SMS pipeline via Semaphore PH
+- Deployed and live on Railway
 
-**Phase 3: Data platform**
-- Anonymized agricultural intelligence for government planning
-- Supply chain optimization for traders and processors
-- Climate-smart agriculture analytics
+**Tech:** TypeScript, React, Express, Gemini AI, Open-Meteo, Tailwind CSS
 
 ---
 
-## 🛠️ Slide 9: Tech Stack
+## Slide 6: Business Model & Roadmap (3:00 - 3:30)
 
-| Layer | Technology |
-|-------|-----------|
-| AI Engine | Google Gemini 3.7 Flash (fast, multilingual, vision) |
-| Frontend | React + Tailwind CSS (mobile-first PWA) |
-| Backend | Node.js + Express + TypeScript |
-| Weather API | Open-Meteo (free, reliable, no key required) |
-| Market Data | DA-AMAS Bantay Presyo database |
-| SMS Gateway | Semaphore PH (local, reliable, affordable) |
-| Hosting | Railway (scalable Node.js) |
-| Vision AI | Gemini multimodal (crop photo diagnosis) |
-| TTS | Gemini TTS + Web Speech API fallback |
+**Phase 1 (Now):** Free for farmers → build user base
+- Partner with fertilizer/seed brands for targeted recommendations
 
-**Built in 8 hours** using Kiro AI IDE with specs-driven development.
+**Phase 2:** Value-added services
+- Crop insurance scoring (weather + farm log data)
+- Premium market alerts for cooperatives
+- Agri-input marketplace
 
----
-
-## 🗺️ Slide 10: Roadmap
-
-| Timeline | Milestone |
-|----------|-----------|
-| **Q3 2026** | Launch beta in Batangas & Nueva Ecija (rice + corn provinces) |
-| **Q4 2026** | Add 10 more crops, expand to Visayas (Cebuano) |
-| **Q1 2027** | Farmer cooperative partnerships (100+ groups) |
-| **Q2 2027** | Crop insurance integration pilot |
-| **Q3 2027** | 100,000 active farmers |
-| **2028** | Expand to other SEA markets (Vietnam, Indonesia, Myanmar) |
+**Roadmap:**
+- Q3 2026: Beta in Batangas & Nueva Ecija
+- Q4 2026: Expand to Visayas (10 more crops)
+- 2027: 100,000 active farmers
+- 2028: Expand to Vietnam, Indonesia, Myanmar
 
 ---
 
-## 👥 Slide 11: Team
+## Slide 7: The Close (3:30 - 3:50)
 
-| Member | Role |
-|--------|------|
-| **Xandrei Xhou** | Lead Developer / AI Architecture |
-| **Ernica Castronero** | Backend & Agent Development |
-| **Shan Reyes** | Frontend & UX Design |
+**The team:**
+- Xandrei Xhou — Lead Dev / AI Architecture
+- Ernica Castronero — Backend & Agents
+- Shan Reyes — Frontend & UX
 
-*Built with deep understanding of Filipino farming context, local market dynamics, and agricultural technology needs.*
-
----
-
-## 🙏 Slide 12: The Ask
-
-**Seeking: ₱2.5M seed funding / grant**
-
-| Use of Funds | Allocation |
-|--------------|-----------|
-| AI compute & infrastructure | 30% |
-| Field testing with real farmers | 25% |
-| Crop knowledge base expansion | 20% |
-| SMS credits for pilot provinces | 15% |
-| Operations | 10% |
-
-**Or:** Partnership with DA, DOST, or agricultural LGUs for pilot deployment.
-
----
-
-## 🌾 Slide 13: Closing
+**The ask:** ₱2.5M seed funding or DA/DOST pilot partnership
 
 > *"AnluwagiFarm. Ang AI na kapitbahay ng magsasaka."*
-
-Every Filipino farmer deserves a knowledgeable neighbor who:
-- Knows when to plant, spray, and sell
-- Speaks their language
-- Works even without internet
-- Is available 24/7, for free
-
-**We're building that neighbor.**
+>
+> Every Filipino farmer deserves a neighbor who knows when to plant, when to spray, and when to sell — in their own language, on any phone.
+>
+> **We're building that neighbor.**
 
 ---
 
 **Live Demo:** https://anluwagi-farm-production.up.railway.app
 
-**Contact:** xandreixhou@gmail.com
-
 **GitHub:** github.com/xandreixhou/aluwagi2
+
+**Contact:** xandreixhou@gmail.com
