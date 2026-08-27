@@ -6,5 +6,6 @@ coverage/
 .DS_Store
 .vscode/
 *.log
+*.pptx
 .env*
 !.env.example
